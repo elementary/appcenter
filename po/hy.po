@@ -1,176 +1,172 @@
 # David Hewitt <davidmhewitt@gmail.com>, 2023.
+# Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 21:17+0000\n"
-"PO-Revision-Date: 2023-02-14 14:20+0000\n"
-"Last-Translator: David Hewitt <davidmhewitt@gmail.com>\n"
-"Language-Team: Armenian <https://l10n.elementary.io/projects/appcenter/"
+"PO-Revision-Date: 2026-11-27 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/appcenter/"
 "appcenter/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.14.2\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-03-14 06:24+0000\n"
 
 #. Add "AppCenter" to the translation catalog
 #: src/Application.vala:26 src/MainWindow.vala:45
 msgid "AppCenter"
-msgstr "Ծրագրային կենտրոն"
+msgstr "AppCenter"
 
 #: src/Application.vala:75
 #, c-format
 msgid "Could not parse the media type %s"
-msgstr ""
+msgstr "Չհաջողվեց վերլուծել մեդիա տեսակը՝ %s"
 
 #: src/Application.vala:94
 #, c-format
 msgid "Specified link '%s' could not be found, searching instead"
-msgstr ""
+msgstr "Նշված «%s» հղումը չգտնվեց, փոխարենը կատարվում է որոնում"
 
 #: src/Application.vala:246
 msgid ""
 "AppCenter will automatically start when this device turns on and run when "
 "its window is closed so that it can automatically check and install updates."
 msgstr ""
+"AppCenter-ն ինքնաբերաբար կգործարկվի սարքը միացնելիս և կաշխատի նաև փակ "
+"պատուհանով, որպեսզի ավտոմատ ստուգի և տեղադրի թարմացումները։"
 
 #: src/Application.vala:323
-#, fuzzy
-#| msgid "%s has been successfully installed"
 msgid "The app has been installed"
-msgstr "%s ամբողջությամբ տեղադրված է"
+msgstr "Հավելվածը տեղադրվել է"
 
 #: src/Application.vala:324 src/MainWindow.vala:225
-#, fuzzy, c-format
-#| msgid "%s has been successfully installed"
+#, c-format
 msgid "“%s” has been installed"
-msgstr "%s ամբողջությամբ տեղադրված է"
+msgstr "«%s»-ը տեղադրվել է"
 
 #: src/Application.vala:334
-#, fuzzy
-#| msgid "%s has been successfully installed"
 msgid "The app has been uninstalled"
-msgstr "%s ամբողջությամբ տեղադրված է"
+msgstr "Հավելվածն ապատեղադրվել է"
 
 #: src/Application.vala:335 src/MainWindow.vala:237
-#, fuzzy, c-format
-#| msgid "%s has been successfully installed"
+#, c-format
 msgid "“%s” has been uninstalled"
-msgstr "%s ամբողջությամբ տեղադրված է"
+msgstr "«%s»-ն ապատեղադրվել է"
 
 #: src/MainWindow.vala:57
 #, c-format
 msgid "Failed to launch “%s“"
-msgstr ""
+msgstr "Չհաջողվեց գործարկել «%s»-ը"
 
 #: src/MainWindow.vala:89
 msgid "Network Not Available."
-msgstr ""
+msgstr "Ցանցն առկա չէ։"
 
 #: src/MainWindow.vala:90
 msgid "Connect to the Internet to browse and install apps."
-msgstr ""
+msgstr "Միացեք համացանցին՝ հավելվածները դիտելու և տեղադրելու համար։"
 
 #: src/MainWindow.vala:100
 msgid "Network Settings…"
-msgstr ""
+msgstr "Ցանցի կարգավորումներ…"
 
 #: src/MainWindow.vala:108
 msgid "Running in Demo Mode"
-msgstr ""
+msgstr "Աշխատում է դեմո ռեժիմում"
 
 #: src/MainWindow.vala:109
 #, c-format
 msgid "Install %s to browse and install apps."
-msgstr ""
+msgstr "Տեղադրեք %s-ը՝ հավելվածները դիտելու և տեղադրելու համար։"
 
 #: src/MainWindow.vala:229 src/Widgets/ActionStack.vala:62
 msgid "Open"
-msgstr ""
+msgstr "Բացել"
 
 #: src/Core/CategoryManager.vala:20
 msgid "Accessories"
-msgstr ""
+msgstr "Օժանդակ գործիքներ"
 
 #: src/Core/CategoryManager.vala:21
 msgid "Audio"
-msgstr ""
+msgstr "Աուդիո"
 
 #: src/Core/CategoryManager.vala:23
 msgid "Communication"
-msgstr ""
+msgstr "Հաղորդակցություն"
 
 #: src/Core/CategoryManager.vala:33
 msgid "Development"
-msgstr ""
+msgstr "Ծրագրավորում"
 
 #: src/Core/CategoryManager.vala:44
 msgid "Education"
-msgstr ""
+msgstr "Կրթություն"
 
 #: src/Core/CategoryManager.vala:46
-#, fuzzy
 msgid "Finance"
-msgstr "Չեղարկել"
+msgstr "Ֆինանսներ"
 
 #: src/Core/CategoryManager.vala:51
 msgid "Fun & Games"
-msgstr ""
+msgstr "Զվարճանք և խաղեր"
 
 #: src/Core/CategoryManager.vala:69
 msgid "Graphics"
-msgstr ""
+msgstr "Գրաֆիկա"
 
 #: src/Core/CategoryManager.vala:79
 msgid "Internet"
-msgstr ""
+msgstr "Համացանց"
 
 #: src/Core/CategoryManager.vala:84
 msgid "Math, Science, & Engineering"
-msgstr ""
+msgstr "Մաթեմատիկա, գիտություն և ճարտարագիտություն"
 
 #: src/Core/CategoryManager.vala:104
 msgid "Media Production"
-msgstr ""
+msgstr "Մեդիա արտադրություն"
 
 #: src/Core/CategoryManager.vala:112
 msgid "Office"
-msgstr ""
+msgstr "Գրասենյակային"
 
 #: src/Core/CategoryManager.vala:120
 msgid "System"
-msgstr ""
+msgstr "Համակարգ"
 
 #: src/Core/CategoryManager.vala:125
 msgid "Universal Access"
-msgstr ""
+msgstr "Մատչելիություն"
 
 #: src/Core/CategoryManager.vala:127
 msgid "Video"
-msgstr ""
+msgstr "Տեսանյութ"
 
 #: src/Core/CategoryManager.vala:133
 msgid "Writing & Language"
-msgstr ""
+msgstr "Գրավոր խոսք և լեզու"
 
 #: src/Core/CategoryManager.vala:144
 msgid "Privacy & Security"
-msgstr ""
+msgstr "Գաղտնիություն և անվտանգություն"
 
 #: src/Core/ChangeInformation.vala:39 src/Core/ChangeInformation.vala:65
 msgid "Waiting"
-msgstr ""
+msgstr "Սպասում"
 
 #: src/Core/ChangeInformation.vala:71
 msgid "Finished"
-msgstr ""
+msgstr "Ավարտված"
 
 #: src/Core/ChangeInformation.vala:79
 msgid "Cancelling"
-msgstr ""
+msgstr "Չեղարկում"
 
 #: src/Core/ChangeInformation.vala:89
 msgid "Starting"
@@ -179,25 +175,23 @@ msgstr "Գործարկում"
 #: src/Core/FlatpakBackend.vala:45
 #, c-format
 msgid "%s (system-wide)"
-msgstr ""
+msgstr "%s (ամբողջ համակարգի համար)"
 
 #: src/Core/FlatpakBackend.vala:224
-#, fuzzy
-#| msgid "Searching for updates…"
 msgid "Runtime Updates"
-msgstr "Թարմացումների որոնում"
+msgstr "Կատարման միջավայրերի թարմացումներ"
 
 #: src/Core/FlatpakBackend.vala:225
 msgid "Updates to app runtimes"
-msgstr ""
+msgstr "Հավելվածների կատարման միջավայրերի թարմացումներ"
 
 #: src/Core/FlatpakBackend.vala:1596 src/Core/FlatpakBackend.vala:1703
 msgid "Component has no flatpak bundle"
-msgstr ""
+msgstr "Բաղադրիչը չունի Flatpak փաթեթ"
 
 #: src/Core/FlatpakBackend.vala:1603 src/Core/FlatpakBackend.vala:1812
 msgid "Error getting flatpak installation"
-msgstr ""
+msgstr "Flatpak տեղադրումը ստանալիս սխալ տեղի ունեցավ"
 
 #: src/Core/FlatpakBackend.vala:1647
 msgid "Installing"
@@ -205,233 +199,239 @@ msgstr "Տեղադրում"
 
 #: src/Core/FlatpakBackend.vala:1720
 msgid "Error getting flatpak installation for removal"
-msgstr ""
+msgstr "Հեռացման համար Flatpak տեղադրումը ստանալիս սխալ տեղի ունեցավ"
 
 #: src/Core/FlatpakBackend.vala:1758
-#, fuzzy
-#| msgid "Uninstall"
 msgid "Uninstalling"
-msgstr "Հեռացնել"
+msgstr "Ապատեղադրում"
 
 #: src/Core/FlatpakBackend.vala:1827
 msgid "Failed to split package key"
-msgstr ""
+msgstr "Չհաջողվեց տրոհել փաթեթի բանալին"
 
 #: src/Core/FlatpakBackend.vala:1915
-#, fuzzy
-#| msgid "Update"
 msgid "Updating"
-msgstr "Թարմացնել"
+msgstr "Թարմացում"
 
 #: src/Core/FlatpakBackend.vala:2024
 #, c-format
 msgid "Version: %s"
-msgstr ""
+msgstr "Տարբերակ՝ %s"
 
 #: src/Core/FlatpakBackend.vala:2029
-#, fuzzy, c-format
-#| msgid "Searching for updates…"
+#, c-format
 msgid "%u runtime with updates"
 msgid_plural "%u runtimes with updates"
-msgstr[0] "Թարմացումների որոնում"
+msgstr[0] "%u կատարման միջավայր ունի թարմացումներ"
 
 #: src/Core/FlatpakBackend.vala:2034
 #, c-format
 msgid "%s:"
-msgstr ""
+msgstr "%s՝"
 
 #: src/Core/FlatpakBackend.vala:2138
 #, c-format
 msgid "%s (local)"
-msgstr ""
+msgstr "%s (տեղային)"
 
 #: src/Core/Job.vala:41
 msgid "Getting download size…"
-msgstr ""
+msgstr "Ստացվում է ներբեռնման չափը…"
 
 #: src/Core/Job.vala:44
-#, fuzzy
-#| msgid "Searching for updates…"
 msgid "Checking for updates…"
-msgstr "Թարմացումների որոնում"
+msgstr "Ստուգվում են թարմացումները…"
 
 #: src/Core/Job.vala:46
-#, fuzzy
-#| msgid "Installing"
 msgid "Installing…"
-msgstr "Տեղադրում"
+msgstr "Տեղադրվում է…"
 
 #: src/Core/Job.vala:48
-#, fuzzy
-#| msgid "Searching for updates…"
 msgid "Installing updates…"
-msgstr "Թարմացումների որոնում"
+msgstr "Տեղադրվում են թարմացումները…"
 
 #: src/Core/Job.vala:50
-#, fuzzy
-#| msgid "Uninstall"
 msgid "Uninstalling…"
-msgstr "Հեռացնել"
+msgstr "Ապատեղադրվում է…"
 
 #: src/Core/Job.vala:52
 msgid "Repairing…"
-msgstr ""
+msgstr "Վերանորոգվում է…"
 
 #: src/Core/Package.vala:309
 #, c-format
 msgid "%s Developers"
-msgstr ""
+msgstr "%s-ի մշակողներ"
 
 #: src/Core/Package.vala:477
 #, c-format
 msgid "Application state not set as installed in AppCenter for package: %s"
-msgstr ""
+msgstr "AppCenter-ում հավելվածի վիճակը նշված չէ որպես տեղադրված։ Փաթեթ՝ %s"
 
 #: src/Core/Stripe.vala:27
 msgid ""
 "An error occurred while processing the card. Please try again later. We "
 "apologize for any inconvenience caused."
 msgstr ""
+"Քարտը մշակելիս սխալ տեղի ունեցավ։ Խնդրում ենք կրկին փորձել ավելի ուշ։ "
+"Ներողություն ենք խնդրում պատճառած անհարմարության համար։"
 
 #: src/Core/Stripe.vala:28
 msgid "Please review your payment info and try again."
-msgstr ""
+msgstr "Խնդրում ենք ստուգել վճարման տվյալներն և կրկին փորձել։"
 
 #: src/Core/Stripe.vala:64 src/Core/Stripe.vala:126
 msgid ""
 "The card number is incorrect. Please try again using the correct card number."
 msgstr ""
+"Քարտի համարը սխալ է։ Խնդրում ենք կրկին փորձել՝ օգտագործելով ճիշտ համարը։"
 
 #: src/Core/Stripe.vala:66
 msgid ""
 "The expiration month is invalid. Please try again using the correct "
 "expiration date."
 msgstr ""
+"Գործողության ժամկետի ամիսն անվավեր է։ Խնդրում ենք կրկին փորձել՝ նշելով ճիշտ "
+"ժամկետը։"
 
 #: src/Core/Stripe.vala:68 src/Core/Stripe.vala:123
 msgid ""
 "The expiration year is invalid. Please try again using the correct "
 "expiration date."
 msgstr ""
+"Գործողության ժամկետի տարին անվավեր է։ Խնդրում ենք կրկին փորձել՝ նշելով ճիշտ "
+"ժամկետը։"
 
 #: src/Core/Stripe.vala:71 src/Core/Stripe.vala:121
 msgid "The CVC number is incorrect. Please try again using the correct CVC."
-msgstr ""
+msgstr "CVC համարը սխալ է։ Խնդրում ենք կրկին փորձել՝ օգտագործելով ճիշտ CVC-ն։"
 
 #: src/Core/Stripe.vala:73 src/Core/Stripe.vala:112
 msgid "The card has expired. Please try again with a different card."
 msgstr ""
+"Քարտի գործողության ժամկետն անցել է։ Խնդրում ենք կրկին փորձել այլ քարտով։"
 
 #: src/Core/Stripe.vala:89
 msgid "There are too many payment requests at the moment, please retry later."
 msgstr ""
+"Այս պահին վճարման չափազանց շատ հարցումներ կան, խնդրում ենք կրկին փորձել "
+"ավելի ուշ։"
 
 #: src/Core/Stripe.vala:106
 msgid ""
 "This card does not support this kind of transaction. Please try again with a "
 "different card."
 msgstr ""
+"Այս քարտը չի աջակցում այս տեսակի գործարքին։ Խնդրում ենք կրկին փորձել այլ "
+"քարտով։"
 
 #: src/Core/Stripe.vala:108
 msgid ""
 "The currency is not supported by this card. Please try again with a "
 "different card."
 msgstr ""
+"Այս քարտը չի աջակցում այս արժույթին։ Խնդրում ենք կրկին փորձել այլ քարտով։"
 
 #: src/Core/Stripe.vala:110
 msgid "The transaction has already been processed."
-msgstr ""
+msgstr "Գործարքն արդեն մշակվել է։"
 
 #: src/Core/Stripe.vala:114
 msgid ""
 "The ZIP/Postal code is incorrect. Please try again using the correct ZIP/"
 "postal code."
 msgstr ""
+"Փոստային ինդեքսը սխալ է։ Խնդրում ենք կրկին փորձել՝ օգտագործելով ճիշտ ինդեքսը։"
 
 #: src/Core/Stripe.vala:116
 msgid "You don't have enough funds. Please use an alternative payment method."
-msgstr ""
+msgstr "Ձեր միջոցները բավարար չեն։ Խնդրում ենք օգտագործել վճարման այլ եղանակ։"
 
 #: src/Core/Stripe.vala:118
 msgid "The amount is incorrect. Please try again using a valid amount."
-msgstr ""
+msgstr "Գումարը սխալ է։ Խնդրում ենք կրկին փորձել՝ նշելով վավեր գումար։"
 
 #: src/Core/Stripe.vala:129
 msgid "The PIN number is incorrect. Please try again using the correct PIN."
-msgstr ""
+msgstr "PIN կոդը սխալ է։ Խնդրում ենք կրկին փորձել՝ օգտագործելով ճիշտ PIN կոդը։"
 
 #: src/Core/Stripe.vala:131
 msgid ""
 "There has been too many PIN attempts. Please try again with a different card."
 msgstr ""
+"PIN կոդի մուտքագրման չափազանց շատ փորձեր են եղել։ Խնդրում ենք կրկին փորձել "
+"այլ քարտով։"
 
 #: src/Core/Stripe.vala:151
 msgid ""
 "Unable to complete the transaction. Please contact your bank for further "
 "information."
 msgstr ""
+"Չհաջողվեց ավարտել գործարքը։ Լրացուցիչ տեղեկությունների համար դիմեք Ձեր բանկին"
+"։"
 
 #: src/Core/Stripe.vala:154
 msgid "The balance or credit limit on the card has been reached."
-msgstr ""
+msgstr "Սպառվել է քարտի մնացորդը կամ վարկային սահմանաչափը։"
 
 #: src/Core/Stripe.vala:157
 msgid "The given card is a test card. Please use a real card to proceed."
 msgstr ""
+"Նշված քարտը փորձնական է։ Շարունակելու համար խնդրում ենք օգտագործել իրական "
+"քարտ։"
 
 #: src/Core/UpdateManager.vala:173
 msgid "Update Available"
 msgid_plural "Updates Available"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Առկա է թարմացում"
 
 #: src/Core/UpdateManager.vala:175
-#, fuzzy, c-format
-#| msgid "%u Update Available"
-#| msgid_plural "%u Updates Available"
+#, c-format
 msgid "%u app update is available"
 msgid_plural "%u app updates are available"
-msgstr[0] "%u Առկա է թարմացում"
+msgstr[0] "Առկա է %u հավելվածի թարմացում"
 
 #: src/Dialogs/InstallFailDialog.vala:27
 msgid ""
 "This may be a temporary issue or could have been caused by external or "
 "manually compiled software."
 msgstr ""
+"Սա կարող է լինել ժամանակավոր խնդիր կամ առաջացած լինել արտաքին կամ ձեռքով "
+"կոմպիլացված ծրագրաշարի պատճառով։"
 
 #: src/Dialogs/InstallFailDialog.vala:37
-#, fuzzy
 msgid "Failed to install app"
-msgstr "Գտնել և տեղադրել ծրագրեր"
+msgstr "Չհաջողվեց տեղադրել հավելվածը"
 
 #: src/Dialogs/InstallFailDialog.vala:40
 #, c-format
 msgid "Failed to install “%s”"
-msgstr ""
+msgstr "Չհաջողվեց տեղադրել «%s»-ը"
 
 #: src/Dialogs/InstallFailDialog.vala:44 src/Dialogs/UpgradeFailDialog.vala:46
 msgid "Repair"
-msgstr ""
+msgstr "Վերանորոգել"
 
 #: src/Dialogs/RepairFailDialog.vala:24
-#, fuzzy
 msgid "Failed to Repair"
-msgstr "Գտնել և տեղադրել ծրագրեր"
+msgstr "Չհաջողվեց վերանորոգել"
 
 #: src/Dialogs/RepairFailDialog.vala:25 src/Dialogs/UpdateFailDialog.vala:26
 msgid ""
 "This may have been caused by external, manually added software repositories "
 "or a corrupted sources file."
 msgstr ""
+"Դա կարող է առաջացած լինել ծրագրաշարի արտաքին, ձեռքով ավելացված պահոցների կամ "
+"վնասված աղբյուրների ֆայլի պատճառով։"
 
 #: src/Dialogs/ReleasesDialog.vala:18
 #, c-format
 msgid "What's new in %s"
-msgstr ""
+msgstr "Ինչ նորություն կա %s-ում"
 
 #: src/Dialogs/StripeDialog.vala:51
 msgid "Payment"
-msgstr ""
+msgstr "Վճարում"
 
 #. TRANSLATORS: The %d is an integer amount of dollars and the %s is the name of the app
 #. being purchased. The order can be changed with "%2$s %1$d". For example:
@@ -439,40 +439,42 @@ msgstr ""
 #: src/Dialogs/StripeDialog.vala:76 src/Dialogs/StripeDialog.vala:248
 #, c-format
 msgid "Pay $%d for %s"
-msgstr ""
+msgstr "Վճարել $%d՝ %s-ի համար"
 
 #: src/Dialogs/StripeDialog.vala:82
 msgid ""
 "This is a one time payment suggested by the developer. You can also choose "
 "your own price."
-msgstr ""
+msgstr "Սա մշակողի առաջարկած միանվագ վճար է։ Կարող եք նաև ընտրել Ձեր գինը։"
 
 #: src/Dialogs/StripeDialog.vala:103
 msgid "or"
-msgstr ""
+msgstr "կամ"
 
 #: src/Dialogs/StripeDialog.vala:143
 msgid "Email"
-msgstr ""
+msgstr "Էլ. փոստ"
 
 #: src/Dialogs/StripeDialog.vala:148
 msgid ""
 "Only used to send you a receipt. You will not be subscribed to any mailing "
 "list."
 msgstr ""
+"Օգտագործվում է միայն Ձեզ անդորրագիր ուղարկելու համար։ Դուք չեք բաժանորդագրվի "
+"որևէ փոստային ցուցակի։"
 
 #: src/Dialogs/StripeDialog.vala:149
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Գաղտնիության քաղաքականություն"
 
 #. / TRANSLATORS: Don't change the order, only transliterate
 #: src/Dialogs/StripeDialog.vala:177
 msgid "MM / YY"
-msgstr ""
+msgstr "ԱԱ / ՏՏ"
 
 #: src/Dialogs/StripeDialog.vala:186
 msgid "CVC"
-msgstr ""
+msgstr "CVC"
 
 #: src/Dialogs/StripeDialog.vala:230 src/Dialogs/StripeDialog.vala:404
 #: src/Widgets/ProgressButton.vala:24
@@ -483,41 +485,40 @@ msgstr "Չեղարկել"
 #: src/Dialogs/StripeDialog.vala:403
 #, c-format
 msgid "Pay $%d.00"
-msgstr ""
+msgstr "Վճարել $%d.00"
 
 #: src/Dialogs/StripeDialog.vala:244
 msgid "Try for Free"
-msgstr ""
+msgstr "Փորձել անվճար"
 
 #: src/Dialogs/StripeDialog.vala:324
 msgid "Processing"
-msgstr ""
+msgstr "Մշակում"
 
 #: src/Dialogs/StripeDialog.vala:349
 msgid "There Was a Problem Processing Your Payment"
-msgstr ""
+msgstr "Վճարումը մշակելիս խնդիր առաջացավ"
 
 #: src/Dialogs/StripeDialog.vala:395
 msgid "Pay Later"
-msgstr ""
+msgstr "Վճարել ավելի ուշ"
 
 #: src/Dialogs/StripeDialog.vala:396
 msgid "Retry"
-msgstr ""
+msgstr "Կրկին փորձել"
 
 #: src/Dialogs/UninstallConfirmDialog.vala:25
 msgid "Uninstalling this app may also delete its data."
-msgstr ""
+msgstr "Այս հավելվածի ապատեղադրումը կարող է ջնջել նաև դրա տվյալները։"
 
 #: src/Dialogs/UninstallConfirmDialog.vala:34
-#, fuzzy
 msgid "Uninstall app?"
-msgstr "Հեռացնել"
+msgstr "Ապատեղադրե՞լ հավելվածը"
 
 #: src/Dialogs/UninstallConfirmDialog.vala:37
 #, c-format
 msgid "Uninstall “%s”?"
-msgstr ""
+msgstr "Ապատեղադրե՞լ «%s»-ը"
 
 #: src/Dialogs/UninstallConfirmDialog.vala:41 src/Views/AppInfoView.vala:84
 msgid "Uninstall"
@@ -526,28 +527,28 @@ msgstr "Հեռացնել"
 #: src/Dialogs/UninstallFailDialog.vala:26
 msgid "This may have been caused by external or manually compiled software."
 msgstr ""
+"Դա կարող է առաջացած լինել արտաքին կամ ձեռքով կոմպիլացված ծրագրաշարի պատճառով։"
 
 #: src/Dialogs/UninstallFailDialog.vala:36
-#, fuzzy
 msgid "Failed to uninstall app"
-msgstr "Գտնել և տեղադրել ծրագրեր"
+msgstr "Չհաջողվեց ապատեղադրել հավելվածը"
 
 #: src/Dialogs/UninstallFailDialog.vala:39
 #, c-format
 msgid "Failed to uninstall “%s”"
-msgstr ""
+msgstr "Չհաջողվեց ապատեղադրել «%s»-ը"
 
 #: src/Dialogs/UpdateFailDialog.vala:25
 msgid "Failed to Fetch Updates"
-msgstr ""
+msgstr "Չհաջողվեց ստանալ թարմացումները"
 
 #: src/Dialogs/UpdateFailDialog.vala:34
 msgid "Ignore"
-msgstr ""
+msgstr "Անտեսել"
 
 #: src/Dialogs/UpdateFailDialog.vala:35
 msgid "Try Again"
-msgstr ""
+msgstr "Կրկին փորձել"
 
 #: src/Dialogs/UpgradeFailDialog.vala:27
 msgid ""
@@ -555,195 +556,193 @@ msgid ""
 "third-party software source, or a package manager error. Manually refreshing "
 "updates may resolve the issue."
 msgstr ""
+"Դա կարող է առաջացած լինել ինքնուրույն տեղադրված կամ ձեռքով կոմպիլացված "
+"ծրագրաշարի, երրորդ կողմի ծրագրաշարի աղբյուրի կամ փաթեթների կառավարիչի սխալի "
+"պատճառով։ Թարմացումները ձեռքով վերաբեռնելը կարող է լուծել խնդիրը։"
 
 #: src/Dialogs/UpgradeFailDialog.vala:37
-#, fuzzy
 msgid "Failed to update app"
-msgstr "Գտնել և տեղադրել ծրագրեր"
+msgstr "Չհաջողվեց թարմացնել հավելվածը"
 
 #: src/Dialogs/UpgradeFailDialog.vala:40
 #, c-format
 msgid "Failed to update “%s”"
-msgstr ""
+msgstr "Չհաջողվեց թարմացնել «%s»-ը"
 
 #: src/Dialogs/UpgradeFailDialog.vala:44
-#, fuzzy
-#| msgid "Searching for updates…"
 msgid "Refresh Updates"
-msgstr "Թարմացումների որոնում"
+msgstr "Վերաբեռնել թարմացումները"
 
 #: src/Views/AppInfoView.vala:205
 msgid "Illicit Substances"
-msgstr ""
+msgstr "Արգելված նյութեր"
 
 #: src/Views/AppInfoView.vala:206
 msgid "Presence of or references to alcohol, narcotics, or tobacco"
-msgstr ""
+msgstr "Ալկոհոլի, թմրանյութերի կամ ծխախոտի առկայություն կամ հիշատակում"
 
 #: src/Views/AppInfoView.vala:211
 msgid "Sex & Nudity"
-msgstr ""
+msgstr "Սեքս և մերկություն"
 
 #: src/Views/AppInfoView.vala:212
 msgid "Adult nudity or sexual themes"
-msgstr ""
+msgstr "Մեծահասակների մերկություն կամ սեռական թեմաներ"
 
 #: src/Views/AppInfoView.vala:217
 msgid "Offensive Language"
-msgstr ""
+msgstr "Վիրավորական խոսք"
 
 #: src/Views/AppInfoView.vala:218
 msgid "Profanity, discriminatory language, or adult humor"
-msgstr ""
+msgstr "Հայհոյանքներ, խտրական խոսք կամ մեծահասակների հումոր"
 
 #: src/Views/AppInfoView.vala:223
 msgid "Gambling"
-msgstr ""
+msgstr "Մոլախաղեր"
 
 #: src/Views/AppInfoView.vala:224
 msgid "Realistic or participatory gambling"
-msgstr ""
+msgstr "Իրատեսական կամ մասնակցությամբ մոլախաղեր"
 
 #: src/Views/AppInfoView.vala:270
 #, c-format
 msgid "%i%%"
-msgstr ""
+msgstr "%i%%"
 
 #: src/Views/AppInfoView.vala:272
 #, c-format
 msgid "%u rating"
 msgid_plural "%u ratings"
-msgstr[0] ""
+msgstr[0] "%u գնահատական"
 
 #: src/Views/AppInfoView.vala:285
 msgid "Made for elementary OS"
-msgstr ""
+msgstr "Ստեղծված է elementary OS-ի համար"
 
 #: src/Views/AppInfoView.vala:286
 msgid "Reviewed by elementary for security, privacy, and system integration"
 msgstr ""
+"Ստուգվել է elementary-ի կողմից՝ անվտանգության, գաղտնիության և համակարգին "
+"ինտեգրման տեսանկյունից"
 
 #: src/Views/AppInfoView.vala:309
 msgid "May Not Be Translated"
-msgstr ""
+msgstr "Հնարավոր է՝ թարգմանված չէ"
 
 #: src/Views/AppInfoView.vala:310
 msgid "This app does not provide language information"
-msgstr ""
+msgstr "Այս հավելվածը լեզուների մասին տեղեկություններ չի տրամադրում"
 
 #: src/Views/AppInfoView.vala:317
-#, fuzzy
-#| msgid "translator-credits"
 msgid "Not Translated"
-msgstr ""
-"Launchpad Contributions:\n"
-"  Arsen Khachatryan https://launchpad.net/~arsench2000\n"
-"  Vahan Harutyunyan https://launchpad.net/~v-harutyunyan\n"
-"  elementaryart (old) https://launchpad.net/~elementaryart\n"
-"  iAbaS https://launchpad.net/~sosabazyan"
+msgstr "Թարգմանված չէ"
 
 #: src/Views/AppInfoView.vala:318
 msgid "This app is not available in your language"
-msgstr ""
+msgstr "Այս հավելվածը հասանելի չէ Ձեր լեզվով"
 
 #: src/Views/AppInfoView.vala:325
 msgid "Not Fully Translated"
-msgstr ""
+msgstr "Ամբողջությամբ թարգմանված չէ"
 
 #: src/Views/AppInfoView.vala:326
 #, c-format
 msgid "This app is %i%% translated in your language"
-msgstr ""
+msgstr "Այս հավելվածի %i%%-ը թարգմանված է Ձեր լեզվով"
 
 #: src/Views/AppInfoView.vala:350
 msgid "Conflict"
-msgstr ""
+msgstr "Հակամարտություն"
 
 #: src/Views/AppInfoView.vala:351
 msgid "Depictions of unsafe situations or aggressive conflict"
-msgstr ""
+msgstr "Վտանգավոր իրավիճակների կամ ագրեսիվ բախումների պատկերում"
 
 #: src/Views/AppInfoView.vala:364
 msgid "Violence"
-msgstr ""
+msgstr "Բռնություն"
 
 #: src/Views/AppInfoView.vala:369
 msgid "Fantasy Violence"
-msgstr ""
+msgstr "Հորինված աշխարհի բռնություն"
 
 #: src/Views/AppInfoView.vala:374
 msgid "Graphic violence, bloodshed, or death"
-msgstr ""
+msgstr "Դաժան բռնություն, արյունահեղություն կամ մահ"
 
 #: src/Views/AppInfoView.vala:418
 msgid "Multiplayer"
-msgstr ""
+msgstr "Բազմախաղացող"
 
 #: src/Views/AppInfoView.vala:419
 msgid "Online play with other people"
-msgstr ""
+msgstr "Առցանց խաղ այլ մարդկանց հետ"
 
 #: src/Views/AppInfoView.vala:435
 msgid "Unmoderated Audio, Video, or Text messaging with other people"
 msgstr ""
+"Չվերահսկվող ձայնային, տեսային կամ տեքստային հաղորդակցություն այլ մարդկանց հետ"
 
 #: src/Views/AppInfoView.vala:437
 msgid "Moderated Audio, Video, or Text messaging with other people"
 msgstr ""
+"Վերահսկվող ձայնային, տեսային կամ տեքստային հաղորդակցություն այլ մարդկանց հետ"
 
 #: src/Views/AppInfoView.vala:441
 msgid "Online Interactions"
-msgstr ""
+msgstr "Առցանց շփումներ"
 
 #: src/Views/AppInfoView.vala:451
 msgid "Location Sharing"
-msgstr ""
+msgstr "Գտնվելու վայրի փոխանցում"
 
 #: src/Views/AppInfoView.vala:452
 msgid "Other people can see your real-world location"
-msgstr ""
+msgstr "Այլ մարդիկ կարող են տեսնել Ձեր իրական գտնվելու վայրը"
 
 #: src/Views/AppInfoView.vala:464
 msgid "Collects anonymous usage data"
-msgstr ""
+msgstr "Հավաքում է օգտագործման անանուն տվյալներ"
 
 #: src/Views/AppInfoView.vala:467
 msgid "Collects usage data that could be used to identify you"
-msgstr ""
+msgstr "Հավաքում է օգտագործման տվյալներ, որոնցով հնարավոր է Ձեզ նույնականացնել"
 
 #: src/Views/AppInfoView.vala:472
 msgid "Info Sharing"
-msgstr ""
+msgstr "Տեղեկությունների փոխանցում"
 
 #: src/Views/AppInfoView.vala:596
 msgid "Screenshot Not Available"
-msgstr ""
+msgstr "Էկրանի նկարն առկա չէ"
 
 #: src/Views/AppInfoView.vala:630
 msgid "What's New"
-msgstr ""
+msgstr "Ինչ նորություն կա"
 
 #: src/Views/AppInfoView.vala:634
 msgid "Version History…"
-msgstr ""
+msgstr "Տարբերակների պատմություն…"
 
 #: src/Views/AppInfoView.vala:754 src/Views/AppInfoView.vala:761
 msgid "Outdated"
-msgstr ""
+msgstr "Հնացած"
 
 #: src/Views/AppInfoView.vala:755
 msgid "May not work as expected or receive security updates"
 msgstr ""
+"Կարող է չաշխատել ինչպես սպասվում է կամ չստանալ անվտանգության թարմացումներ"
 
 #: src/Views/AppInfoView.vala:762
 msgid "May not work as expected or support the latest features"
 msgstr ""
+"Կարող է չաշխատել ինչպես սպասվում է կամ չաջակցել նորագույն "
+"հնարավորություններին"
 
 #: src/Views/AppInfoView.vala:770
-#, fuzzy
-#| msgid "Uninstall"
 msgid "Unstable"
-msgstr "Հեռացնել"
+msgstr "Անկայուն"
 
 #: src/Views/AppInfoView.vala:771
 #, c-format
@@ -751,99 +750,106 @@ msgid ""
 "Built for an unstable version of %s; may contain major issues. Not "
 "recommended for use on a production system."
 msgstr ""
+"Ստեղծված է %s-ի անկայուն տարբերակի համար և կարող է լուրջ խնդիրներ ունենալ։ "
+"Խորհուրդ չի տրվում օգտագործել աշխատանքային համակարգում։"
 
 #: src/Views/AppInfoView.vala:784
 msgid "Insecure Sandbox"
-msgstr ""
+msgstr "Անապահով մեկուսացված միջավայր"
 
 #: src/Views/AppInfoView.vala:785
 msgid "Can ignore or modify its own system permissions"
-msgstr ""
+msgstr "Կարող է անտեսել կամ փոփոխել սեփական համակարգային թույլտվությունները"
 
 #: src/Views/AppInfoView.vala:794
 msgid "System Folder Access"
-msgstr ""
+msgstr "Համակարգային պանակների հասանելիություն"
 
 #: src/Views/AppInfoView.vala:795
 msgid "Including everyone's Home folders, but not including system internals"
-msgstr ""
+msgstr "Ներառյալ բոլորի տնային պանակները, բայց առանց համակարգի ներքին ֆայլերի"
 
 #: src/Views/AppInfoView.vala:802
 msgid "Home Folder Access"
-msgstr ""
+msgstr "Տնային պանակի հասանելիություն"
 
 #: src/Views/AppInfoView.vala:803
 msgid ""
 "Including all documents, downloads, music, pictures, videos, and any hidden "
 "folders"
 msgstr ""
+"Ներառյալ բոլոր փաստաթղթերը, ներբեռնումները, երաժշտությունը, նկարները, "
+"տեսանյութերն և բոլոր թաքնված պանակները"
 
 #: src/Views/AppInfoView.vala:812
 msgid "Legacy Autostart"
-msgstr ""
+msgstr "Հնացած ինքնագործարկում"
 
 #: src/Views/AppInfoView.vala:813
 msgid "Can automatically start up and run in the background without asking"
 msgstr ""
+"Կարող է ինքնաբերաբար գործարկվել և աշխատել ֆոնում՝ առանց թույլտվություն "
+"խնդրելու"
 
 #: src/Views/AppInfoView.vala:822
 msgid "Location Access"
-msgstr ""
+msgstr "Գտնվելու վայրի հասանելիություն"
 
 #: src/Views/AppInfoView.vala:823
 msgid "Can see your precise location at any time without asking"
 msgstr ""
+"Կարող է ցանկացած պահի տեսնել Ձեր ճշգրիտ գտնվելու վայրը՝ առանց թույլտվություն "
+"խնդրելու"
 
 #: src/Views/AppInfoView.vala:832
 msgid "Legacy Notifications"
-msgstr ""
+msgstr "Հնացած ծանուցումներ"
 
 #: src/Views/AppInfoView.vala:833
 msgid ""
 "Bubbles may not be configurable or appear in notification center as “Other”"
 msgstr ""
+"Ծանուցումների պղպջակները կարող են կարգավորելի չլինել կամ ծանուցումների "
+"կենտրոնում երևալ որպես «Այլ»"
 
 #: src/Views/AppInfoView.vala:842
 msgid "System Settings Access"
-msgstr ""
+msgstr "Համակարգի կարգավորումների հասանելիություն"
 
 #: src/Views/AppInfoView.vala:843
 msgid "Can read and modify system settings"
-msgstr ""
+msgstr "Կարող է կարդալ և փոփոխել համակարգի կարգավորումները"
 
 #: src/Views/AppInfoView.vala:987
 msgid "Requires a Controller"
-msgstr ""
+msgstr "Պահանջում է խաղային կառավարիչ"
 
 #: src/Views/AppInfoView.vala:990
 msgid "Recommends a Controller"
-msgstr ""
+msgstr "Խորհուրդ է տրվում խաղային կառավարիչ"
 
 #: src/Views/AppInfoView.vala:993
 msgid "Play With a Controller"
-msgstr ""
+msgstr "Խաղացեք խաղային կառավարիչով"
 
 #: src/Views/AppInfoView.vala:997
 msgid "Such as a PlayStation, Xbox, or 8BitDo controller."
-msgstr ""
+msgstr "Օրինակ՝ PlayStation, Xbox կամ 8BitDo կառավարիչ։"
 
 #: src/Views/AppListUpdateView.vala:23
-#, fuzzy
-#| msgid "Show available updates"
 msgid "Available Updates"
-msgstr "Ցույց տալ առկա թարմացումները"
+msgstr "Առկա թարմացումներ"
 
 #: src/Views/AppListUpdateView.vala:32
-#, fuzzy, c-format
-#| msgid "Show available updates"
+#, c-format
 msgid "%u Available Update"
 msgid_plural "%u Available Updates"
-msgstr[0] "Ցույց տալ առկա թարմացումները"
+msgstr[0] "%u առկա թարմացում"
 
 #: src/Views/AppListUpdateView.vala:43 src/Widgets/SizeLabel.vala:23
 #, c-format
 msgid "Up to %s"
-msgstr ""
+msgstr "Մինչև %s"
 
 #: src/Views/AppListUpdateView.vala:51
 msgid "Update All"
@@ -851,7 +857,7 @@ msgstr "Թարմացնել բոլորը"
 
 #: src/Views/AppListUpdateView.vala:75
 msgid "In Progress"
-msgstr ""
+msgstr "Ընթացքի մեջ"
 
 #: src/Views/AppListUpdateView.vala:91
 msgid "Up to Date"
@@ -859,33 +865,26 @@ msgstr "Թարմացված"
 
 #: src/Views/AppListUpdateView.vala:131
 msgid "Automatically Update Free & Purchased Apps"
-msgstr ""
+msgstr "Ավտոմատ թարմացնել անվճար և գնված հավելվածները"
 
 #: src/Views/AppListUpdateView.vala:132
 msgid "Apps being tried for free will not update automatically"
-msgstr ""
+msgstr "Անվճար փորձարկվող հավելվածներն ավտոմատ չեն թարմացվի"
 
 #: src/Views/AppListUpdateView.vala:136
-#, fuzzy
-#| msgid "Searching for updates…"
 msgid "Check for Updates"
-msgstr "Թարմացումների որոնում"
+msgstr "Ստուգել թարմացումները"
 
 #: src/Views/AppListUpdateView.vala:161
-#, fuzzy
-#| msgid "Starting"
 msgid "Settings"
-msgstr "Գործարկում"
+msgstr "Կարգավորումներ"
 
 #. / TRANSLATORS: the action of searching
 #: src/Views/AppListUpdateView.vala:170 src/Views/CategoryView.vala:67
 #: src/Views/Homepage.vala:130
-#, fuzzy
-#| msgctxt "view"
-#| msgid "Search"
 msgctxt "action"
 msgid "Search"
-msgstr "Որոնում"
+msgstr "Որոնել"
 
 #. / TRANSLATORS: the name of the Installed Apps view
 #: src/Views/AppListUpdateView.vala:189
@@ -896,59 +895,53 @@ msgstr "Տեղադրված է"
 #: src/Views/AppListUpdateView.vala:219
 #, c-format
 msgid "Last checked %s"
-msgstr ""
+msgstr "Վերջին ստուգումը՝ %s"
 
 #: src/Views/AuthorView.vala:32
 #, c-format
 msgid "Other Apps by %s"
-msgstr ""
+msgstr "%s-ի այլ հավելվածները"
 
 #: src/Views/CategoryView.vala:33 src/Views/Homepage.vala:64
 msgid "Recently Updated"
-msgstr ""
+msgstr "Վերջերս թարմացված"
 
 #: src/Views/CategoryView.vala:35
-#, fuzzy
-#| msgid "Search Apps"
 msgid "Paid Apps"
-msgstr "Փնտրել ծրագրեր"
+msgstr "Վճարովի հավելվածներ"
 
 #: src/Views/CategoryView.vala:37
-#, fuzzy
-#| msgid "Search Apps"
 msgid "Free Apps"
-msgstr "Փնտրել ծրագրեր"
+msgstr "Անվճար հավելվածներ"
 
 #: src/Views/Homepage.vala:87
 msgid "Categories"
 msgstr "Կատեգորիաներ"
 
 #: src/Views/Homepage.vala:137
-#, fuzzy
 msgctxt "view"
 msgid "Updates & installed apps"
-msgstr "Գտնել և տեղադրել ծրագրեր"
+msgstr "Թարմացումներ և տեղադրված հավելվածներ"
 
 #: src/Views/Homepage.vala:180
-#, fuzzy
 msgid "Home"
 msgstr "Գլխավոր"
 
 #: src/Views/SearchView.vala:41 src/Views/SearchView.vala:148
 msgid "Flathub"
-msgstr ""
+msgstr "Flathub"
 
 #: src/Views/SearchView.vala:42
 msgid "No Apps Found"
-msgstr ""
+msgstr "Հավելվածներ չեն գտնվել"
 
 #: src/Views/SearchView.vala:43 src/Views/SearchView.vala:158
 msgid "The search term must be at least 3 characters long."
-msgstr ""
+msgstr "Որոնման բառը պետք է ունենա առնվազն 3 նիշ։"
 
 #: src/Views/SearchView.vala:51 src/Views/SearchView.vala:187
 msgid "Search Apps"
-msgstr "Փնտրել ծրագրեր"
+msgstr "Որոնել հավելվածներ"
 
 #. / TRANSLATORS: the name of the Search view
 #: src/Views/SearchView.vala:100
@@ -961,20 +954,21 @@ msgstr "Որոնում"
 msgid ""
 "Try changing search terms. You can also sideload Flatpak apps e.g. from %s"
 msgstr ""
+"Փորձեք փոխել որոնման բառերը։ Կարող եք նաև ինքնուրույն տեղադրել Flatpak "
+"հավելվածներ, օրինակ՝ %s-ից"
 
 #: src/Views/SearchView.vala:182
 #, c-format
 msgid "Search %s"
-msgstr ""
+msgstr "Որոնել՝ %s"
 
 #: src/Widgets/ActionStack.vala:35
 msgid "In-app purchases"
-msgstr ""
+msgstr "Գնումներ հավելվածի ներսում"
 
 #: src/Widgets/ActionStack.vala:138 src/Widgets/HumbleButton.vala:67
-#, fuzzy
 msgid "Install"
-msgstr "Տեղադրված է"
+msgstr "Տեղադրել"
 
 #: src/Widgets/ActionStack.vala:153
 msgid "Update"
@@ -982,142 +976,142 @@ msgstr "Թարմացնել"
 
 #: src/Widgets/AddonList.vala:14
 msgid "Add-Ons"
-msgstr ""
+msgstr "Հավելումներ"
 
 #: src/Widgets/CardNumberEntry.vala:29
 msgid "Card Number"
-msgstr ""
+msgstr "Քարտի համար"
 
 #: src/Widgets/HumbleButton.vala:54
 msgid "Requires payments, which are not enabled"
-msgstr ""
+msgstr "Պահանջում է վճարումներ, որոնք միացված չեն"
 
 #. / This amount will be US Dollars. Some languages might need a "$%dUSD"
 #: src/Widgets/HumbleButton.vala:98
 #, c-format
 msgid "$%d.00"
-msgstr ""
+msgstr "$%d.00"
 
 #. / This amount will be US Dollars. Some languages might need a "$%dUSD"
 #: src/Widgets/HumbleButton.vala:101
 #, c-format
 msgid "$%d"
-msgstr ""
+msgstr "$%d"
 
 #: src/Widgets/LinkListBox.vala:35
 msgid "Website"
-msgstr ""
+msgstr "Կայք"
 
 #: src/Widgets/LinkListBox.vala:45
 msgid "Get Help"
-msgstr ""
+msgstr "Ստանալ օգնություն"
 
 #: src/Widgets/LinkListBox.vala:55
 msgid "Send Feedback"
-msgstr ""
+msgstr "Ուղարկել հետադարձ կապ"
 
 #: src/Widgets/LinkListBox.vala:65
 msgid "Contact The Developer"
-msgstr ""
+msgstr "Կապվել մշակողի հետ"
 
 #: src/Widgets/LinkListBox.vala:107
 msgid "Sponsor"
-msgstr ""
+msgstr "Հովանավորել"
 
 #: src/Widgets/LinkListBox.vala:117
 msgid "Contribute Translations"
-msgstr ""
+msgstr "Օգնել թարգմանությանը"
 
 #: src/Widgets/LinkListBox.vala:127
 msgid "Get The Source Code"
-msgstr ""
+msgstr "Ստանալ սկզբնական կոդը"
 
 #: src/Widgets/LinkListBox.vala:137
 msgid "Get Involved"
-msgstr ""
+msgstr "Միանալ նախագծին"
 
 #: src/Widgets/LinkListBox.vala:203
 msgid "No License"
-msgstr ""
+msgstr "Լիցենզիա չկա"
 
 #: src/Widgets/LinkListBox.vala:204 src/Widgets/LinkListBox.vala:263
-#, fuzzy, c-format
-#| msgid "Getting information"
+#, c-format
 msgid "Contact %s for licensing information"
-msgstr "Ինֆորմացիայի ստացում"
+msgstr "Լիցենզավորման մասին տեղեկությունների համար կապվեք %s-ի հետ"
 
 #. TRANSLATORS: delimiter for a list of software licenses
 #: src/Widgets/LinkListBox.vala:216
 msgid ", "
-msgstr ""
+msgstr ", "
 
 #: src/Widgets/LinkListBox.vala:217
 msgid "Mixed License"
-msgstr ""
+msgstr "Խառը լիցենզիա"
 
 #: src/Widgets/LinkListBox.vala:231
-#, fuzzy
 msgid "Free Software"
-msgstr "Խմբագրել ծրագրերի աղբյուրը"
+msgstr "Ազատ ծրագրաշար"
 
 #. TRANSLATORS: Replace the link with the version for your language
 #: src/Widgets/LinkListBox.vala:235
 msgid "https://www.gnu.org/philosophy/free-sw"
-msgstr ""
+msgstr "https://www.gnu.org/philosophy/free-sw"
 
 #: src/Widgets/LinkListBox.vala:241 src/Widgets/LinkListBox.vala:286
 msgid "Proprietary"
-msgstr ""
+msgstr "Սեփականատիրական"
 
 #. TRANSLATORS: Replace the link with the version for your language
 #: src/Widgets/LinkListBox.vala:245
 msgid "https://www.gnu.org/proprietary/proprietary.en.html"
-msgstr ""
+msgstr "https://www.gnu.org/proprietary/proprietary.en.html"
 
 #: src/Widgets/LinkListBox.vala:251 src/Widgets/LinkListBox.vala:284
 msgid "Public Domain"
-msgstr ""
+msgstr "Հանրային սեփականություն"
 
 #. TRANSLATORS: Replace the link with the version for your language
 #: src/Widgets/LinkListBox.vala:254
 msgid "https://en.wikipedia.org/wiki/Public_domain"
 msgstr ""
+"https://hy.wikipedia.org/wiki/"
+"%D5%80%D5%A1%D5%B6%D6%80%D5%A1%D5%B5%D5%AB%D5%B6_%D5%BD%D5%A5%D6%83%D5%A1%D5%AF%D5%A1%D5%B6%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6"
 
 #: src/Widgets/LinkListBox.vala:259
 msgid "Custom License"
-msgstr ""
+msgstr "Հատուկ լիցենզիա"
 
 #: src/Widgets/LinkListBox.vala:342
 msgid "Payment provided by Stripe"
-msgstr ""
+msgstr "Վճարումն իրականացվում է Stripe-ի միջոցով"
 
 #: src/Widgets/ReleaseRow.vala:66
 msgid "Fixed Issues"
-msgstr ""
+msgstr "Շտկված խնդիրներ"
 
 #: src/Widgets/ReleaseRow.vala:97
 msgid "Unknown date"
-msgstr ""
+msgstr "Անհայտ ամսաթիվ"
 
 #: src/Widgets/ReleaseRow.vala:104
 msgid "Unknown version"
-msgstr ""
+msgstr "Անհայտ տարբերակ"
 
 #: src/Widgets/ReleaseRow.vala:120
 msgid "No description available"
-msgstr ""
+msgstr "Նկարագրություն չկա"
 
 #: src/Widgets/SizeLabel.vala:39
 msgid "Actual Download Size Likely to Be Smaller"
-msgstr ""
+msgstr "Ներբեռնման իրական չափը, հավանաբար, ավելի փոքր կլինի"
 
 #: src/Widgets/SizeLabel.vala:40
 msgid "Only the parts of apps and updates that are needed will be downloaded."
-msgstr ""
+msgstr "Կներբեռնվեն միայն հավելվածների և թարմացումների անհրաժեշտ մասերը։"
 
 #: src/Widgets/AppContainers/InstalledPackageRowGrid.vala:63
 msgid "Release notes"
-msgstr ""
+msgstr "Թողարկման նշումներ"
 
 #, c-format
 #~ msgid "%u Update Available"
