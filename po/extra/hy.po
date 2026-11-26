@@ -3,25 +3,27 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 21:17+0000\n"
-"PO-Revision-Date: 2015-12-16 07:08+0000\n"
-"Last-Translator: Corentin Noël <corentin@elementaryos.org>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2026-11-27 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/appcenter/"
+"extra/hy/>\n"
+"Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-03-14 06:26+0000\n"
-"X-Generator: Launchpad (build 18331)\n"
 
 #: data/appcenter.metainfo.xml.in:11
 #: data/io.elementary.appcenter.desktop.in.in:5
 msgid "AppCenter"
-msgstr ""
+msgstr "AppCenter"
 
 #: data/appcenter.metainfo.xml.in:12
 #: data/io.elementary.appcenter.desktop.in.in:6
 msgid "Browse and manage apps"
-msgstr ""
+msgstr "Դիտեք և կառավարեք հավելվածները"
 
 #: data/appcenter.metainfo.xml.in:14
 msgid ""
@@ -31,22 +33,28 @@ msgid ""
 "is also used for updating your system to the latest and greatest version for "
 "new features and fixes."
 msgstr ""
+"elementary-ի բաց կոդով հավելվածների խանութը, որտեղ վճարում եք այնքան, որքան "
+"ցանկանում եք։ Հավելվածները ստուգվում և ընտրվում են elementary-ի կողմից՝ "
+"ապահովելու համակարգին հարազատ, գաղտնիությունը հարգող և անվտանգ փորձառություն"
+"։ Թերթեք ըստ կատեգորիաների կամ որոնեք և բացահայտեք նոր հավելվածներ։ "
+"AppCenter-ն օգտագործվում է նաև Ձեր համակարգը վերջին և լավագույն տարբերակին "
+"թարմացնելու համար՝ նոր հնարավորություններ և շտկումներ ստանալու նպատակով։"
 
 #: data/appcenter.metainfo.xml.in:19
 msgid "Discover new apps"
-msgstr ""
+msgstr "Բացահայտեք նոր հավելվածներ"
 
 #: data/appcenter.metainfo.xml.in:23
 msgid "Stay up to date"
-msgstr ""
+msgstr "Միշտ թարմացված մնացեք"
 
 #: data/appcenter.metainfo.xml.in:27
 msgid "Pay what you can to support developers"
-msgstr ""
+msgstr "Աջակցեք մշակողներին՝ վճարելով Ձեր հնարավորության չափով"
 
 #: data/appcenter.metainfo.xml.in:62
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/appcenter.metainfo.xml.in:70 data/appcenter.metainfo.xml.in:79
 #: data/appcenter.metainfo.xml.in:94 data/appcenter.metainfo.xml.in:108
@@ -56,7 +64,7 @@ msgstr ""
 #: data/appcenter.metainfo.xml.in:242 data/appcenter.metainfo.xml.in:257
 #: data/appcenter.metainfo.xml.in:271
 msgid "Other Improvements:"
-msgstr ""
+msgstr "Այլ բարելավումներ՝"
 
 #: data/appcenter.metainfo.xml.in:72 data/appcenter.metainfo.xml.in:81
 #: data/appcenter.metainfo.xml.in:96 data/appcenter.metainfo.xml.in:110
@@ -66,82 +74,100 @@ msgstr ""
 #: data/appcenter.metainfo.xml.in:247 data/appcenter.metainfo.xml.in:259
 #: data/appcenter.metainfo.xml.in:273
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/appcenter.metainfo.xml.in:82
 msgid "Performance improvements"
-msgstr ""
+msgstr "Բարելավվել է արտադրողականությունը"
 
 #: data/appcenter.metainfo.xml.in:188 data/appcenter.metainfo.xml.in:218
 #: data/appcenter.metainfo.xml.in:238 data/appcenter.metainfo.xml.in:266
 msgid "New features:"
-msgstr ""
+msgstr "Նոր հնարավորություններ՝"
 
 #: data/appcenter.metainfo.xml.in:190
 msgid "Manage autostart in System Settings → Applications"
 msgstr ""
+"Ինքնագործարկումը կառավարվում է «Համակարգի կարգավորումներ» → «Հավելվածներ» "
+"բաժնում"
 
 #: data/appcenter.metainfo.xml.in:194
 msgid "Automatic app updates by default"
-msgstr ""
+msgstr "Հավելվածները լռելյայն ավտոմատ թարմացվում են"
 
 #: data/appcenter.metainfo.xml.in:195
 msgid "OS Updates have moved to System Settings"
-msgstr ""
+msgstr "ՕՀ-ի թարմացումները տեղափոխվել են «Համակարգի կարգավորումներ»"
 
 #: data/appcenter.metainfo.xml.in:196
 msgid ""
 "Badge apps made for elementary OS instead of badging apps from other remotes"
 msgstr ""
+"Այլ հեռակա պահոցների հավելվածները նշելու փոխարեն նշանով առանձնացվում են "
+"elementary OS-ի համար ստեղծվածները"
 
 #: data/appcenter.metainfo.xml.in:220
 msgid "Warn when apps use legacy Autostart, Notifications"
 msgstr ""
+"Զգուշացում է ցուցադրվում, երբ հավելվածներն օգտագործում են հնացած "
+"ինքնագործարկում կամ ծանուցումներ"
 
 #: data/appcenter.metainfo.xml.in:224
 msgid "Fix flickering on AppInfo views when getting install size"
 msgstr ""
+"Շտկվել է հավելվածի տեղեկությունների դիտումների թարթումը տեղադրման չափը "
+"ստանալիս"
 
 #: data/appcenter.metainfo.xml.in:240
 msgid ""
 "Warn when apps have access to Home or system folders, location, settings, or "
 "have an insecure sandbox."
 msgstr ""
+"Զգուշացում է ցուցադրվում, երբ հավելվածներն ունեն տնային կամ համակարգային "
+"պանակների, գտնվելու վայրի, կարգավորումների հասանելիություն կամ անապահով "
+"մեկուսացված միջավայր։"
 
 #: data/appcenter.metainfo.xml.in:244
 msgid "Tighten up spacing and margins in App Info views"
 msgstr ""
+"Խտացվել են բացատներն ու լուսանցքները հավելվածի տեղեկությունների դիտումներում"
 
 #: data/appcenter.metainfo.xml.in:245
 msgid "Show a placeholder banner on the home page when loading"
-msgstr ""
+msgstr "Բեռնման ընթացքում գլխավոր էջում ցուցադրվում է ժամանակավոր բաններ"
 
 #: data/appcenter.metainfo.xml.in:246
 msgid "Don't list non-AppCenter apps under a separate header in category views"
 msgstr ""
+"Կատեգորիաների դիտումներում AppCenter-ից դուրս հավելվածներն այլևս չեն "
+"թվարկվում առանձին վերնագրի տակ"
 
 #: data/appcenter.metainfo.xml.in:268
 msgid "Offer a Repair option if Flatpak updates fail"
 msgstr ""
+"Flatpak-ի թարմացումների ձախողման դեպքում առաջարկվում է վերանորոգման տարբերակ"
 
 #: data/appcenter.metainfo.xml.in:269
 msgid ""
 "Show a message in the updates view when up to date, including when updates "
 "were last checked"
 msgstr ""
+"Երբ ամեն ինչ թարմացված է, թարմացումների դիտումում ցուցադրվում է "
+"հաղորդագրություն, այդ թվում՝ վերջին ստուգման ժամանակը"
 
 #: data/io.elementary.appcenter.desktop.in.in:8
 msgid "install;uninstall;remove;catalogue;store;apps;software;"
 msgstr ""
+"տեղադրել;ապատեղադրել;հեռացնել;կատալոգ;խանութ;հավելվածներ;ծրագրեր;install;uninstall;remove;catalogue;store;apps;software;"
 
 #: data/io.elementary.appcenter.desktop.in.in:25
 msgid "Check for Updates"
-msgstr ""
+msgstr "Ստուգել թարմացումները"
 
 #: data/io.elementary.appcenter.policy.in:10
 msgid "Repair software sources"
-msgstr ""
+msgstr "Վերանորոգել ծրագրաշարի աղբյուրները"
 
 #: data/io.elementary.appcenter.policy.in:11
 msgid "Authentication is required to repair software sources"
-msgstr ""
+msgstr "Ծրագրաշարի աղբյուրները վերանորոգելու համար անհրաժեշտ է նույնականացում"
