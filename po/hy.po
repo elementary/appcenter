@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 21:17+0000\n"
-"PO-Revision-Date: 2026-11-27 19:05+0000\n"
+"PO-Revision-Date: 2026-12-03 19:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/appcenter/"
 "appcenter/hy/>\n"
@@ -513,12 +513,12 @@ msgstr "Այս հավելվածի ապատեղադրումը կարող է ջն�
 
 #: src/Dialogs/UninstallConfirmDialog.vala:34
 msgid "Uninstall app?"
-msgstr "Ապատեղադրե՞լ հավելվածը"
+msgstr "Ապատեղադրե՞լ հավելվածը?"
 
 #: src/Dialogs/UninstallConfirmDialog.vala:37
 #, c-format
 msgid "Uninstall “%s”?"
-msgstr "Ապատեղադրե՞լ «%s»-ը"
+msgstr "Ապատեղադրե՞լ «%s»-ը?"
 
 #: src/Dialogs/UninstallConfirmDialog.vala:41 src/Views/AppInfoView.vala:84
 msgid "Uninstall"
@@ -1073,9 +1073,7 @@ msgstr "Հանրային սեփականություն"
 #. TRANSLATORS: Replace the link with the version for your language
 #: src/Widgets/LinkListBox.vala:254
 msgid "https://en.wikipedia.org/wiki/Public_domain"
-msgstr ""
-"https://hy.wikipedia.org/wiki/"
-"%D5%80%D5%A1%D5%B6%D6%80%D5%A1%D5%B5%D5%AB%D5%B6_%D5%BD%D5%A5%D6%83%D5%A1%D5%AF%D5%A1%D5%B6%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6"
+msgstr "https://hy.wikipedia.org/wiki/հանրության_սեփականություն"
 
 #: src/Widgets/LinkListBox.vala:259
 msgid "Custom License"
