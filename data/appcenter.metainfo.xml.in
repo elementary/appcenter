@@ -65,13 +65,18 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
-    <release version="8.4.1" date="2026-08-04">
+    <release version="8.4.1" date="2026-12-07">
       <description>
         <p>Other Improvements:</p>
         <ul>
           <li>Updated translations</li>
         </ul>
       </description>
+      <issues>
+        <issue url="https://github.com/elementary/appcenter/issues/2445">Fails to load appstream on OS 9</issue>
+        <issue url="https://github.com/elementary/appcenter/issues/2450">Suspend+idle inhibitor leaks indefinitely if a backend job hangs in the working state</issue>
+        <issue url="https://github.com/elementary/appcenter/issues/2453">--load-local results segfault</issue>
+      </issues>
     </release>
 
     <release version="8.4.0" date="2026-03-31">
