@@ -1,7 +1,7 @@
 project(
     'io.elementary.appcenter',
     'vala', 'c',
-    version: '8.4.1',
+    version: '8.5.0',
     meson_version: '>=0.57.0'
 )
 
