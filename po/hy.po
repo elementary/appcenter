@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 21:17+0000\n"
-"PO-Revision-Date: 2026-12-03 19:04+0000\n"
+"PO-Revision-Date: 2026-12-17 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/appcenter/"
 "appcenter/hy/>\n"
@@ -397,7 +397,7 @@ msgid ""
 "manually compiled software."
 msgstr ""
 "Սա կարող է լինել ժամանակավոր խնդիր կամ առաջացած լինել արտաքին կամ ձեռքով "
-"կոմպիլացված ծրագրաշարի պատճառով։"
+"կոմպիլացված ծրագրերի պատճառով։"
 
 #: src/Dialogs/InstallFailDialog.vala:37
 msgid "Failed to install app"
@@ -421,7 +421,7 @@ msgid ""
 "This may have been caused by external, manually added software repositories "
 "or a corrupted sources file."
 msgstr ""
-"Դա կարող է առաջացած լինել ծրագրաշարի արտաքին, ձեռքով ավելացված պահոցների կամ "
+"Դա կարող է առաջացած լինել արտաքին, ձեռքով ավելացված ծրագրային պահոցների կամ "
 "վնասված աղբյուրների ֆայլի պատճառով։"
 
 #: src/Dialogs/ReleasesDialog.vala:18
@@ -527,7 +527,7 @@ msgstr "Հեռացնել"
 #: src/Dialogs/UninstallFailDialog.vala:26
 msgid "This may have been caused by external or manually compiled software."
 msgstr ""
-"Դա կարող է առաջացած լինել արտաքին կամ ձեռքով կոմպիլացված ծրագրաշարի պատճառով։"
+"Դա կարող է առաջացած լինել արտաքին կամ ձեռքով կոմպիլացված ծրագրերի պատճառով։"
 
 #: src/Dialogs/UninstallFailDialog.vala:36
 msgid "Failed to uninstall app"
@@ -557,8 +557,8 @@ msgid ""
 "updates may resolve the issue."
 msgstr ""
 "Դա կարող է առաջացած լինել ինքնուրույն տեղադրված կամ ձեռքով կոմպիլացված "
-"ծրագրաշարի, երրորդ կողմի ծրագրաշարի աղբյուրի կամ փաթեթների կառավարիչի սխալի "
-"պատճառով։ Թարմացումները ձեռքով վերաբեռնելը կարող է լուծել խնդիրը։"
+"ծրագրերի, երրորդ կողմի ծրագրային ապահովման աղբյուրի կամ փաթեթների կառավարչի "
+"սխալի պատճառով։ Թարմացումները ձեռքով վերաբեռնելը կարող է լուծել խնդիրը։"
 
 #: src/Dialogs/UpgradeFailDialog.vala:37
 msgid "Failed to update app"
@@ -1050,7 +1050,7 @@ msgstr "Խառը լիցենզիա"
 
 #: src/Widgets/LinkListBox.vala:231
 msgid "Free Software"
-msgstr "Ազատ ծրագրաշար"
+msgstr "Ազատ ծրագրային ապահովում"
 
 #. TRANSLATORS: Replace the link with the version for your language
 #: src/Widgets/LinkListBox.vala:235
