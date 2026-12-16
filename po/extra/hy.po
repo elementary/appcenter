@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 21:17+0000\n"
-"PO-Revision-Date: 2026-11-27 19:05+0000\n"
+"PO-Revision-Date: 2026-12-17 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/appcenter/"
 "extra/hy/>\n"
@@ -93,7 +93,7 @@ msgstr ""
 
 #: data/appcenter.metainfo.xml.in:194
 msgid "Automatic app updates by default"
-msgstr "Հավելվածները լռելյայն ավտոմատ թարմացվում են"
+msgstr "Հավելվածների ավտոմատ թարմացումը լռելյայն միացվել է"
 
 #: data/appcenter.metainfo.xml.in:195
 msgid "OS Updates have moved to System Settings"
@@ -103,13 +103,13 @@ msgstr "ՕՀ-ի թարմացումները տեղափոխվել են «Համա�
 msgid ""
 "Badge apps made for elementary OS instead of badging apps from other remotes"
 msgstr ""
-"Այլ հեռակա պահոցների հավելվածները նշելու փոխարեն նշանով առանձնացվում են "
+"Այլ հեռակա պահոցների հավելվածները նշելու փոխարեն նշանով առանձնացվել են "
 "elementary OS-ի համար ստեղծվածները"
 
 #: data/appcenter.metainfo.xml.in:220
 msgid "Warn when apps use legacy Autostart, Notifications"
 msgstr ""
-"Զգուշացում է ցուցադրվում, երբ հավելվածներն օգտագործում են հնացած "
+"Ավելացվել է զգուշացում, երբ հավելվածներն օգտագործում են հնացած "
 "ինքնագործարկում կամ ծանուցումներ"
 
 #: data/appcenter.metainfo.xml.in:224
@@ -123,7 +123,7 @@ msgid ""
 "Warn when apps have access to Home or system folders, location, settings, or "
 "have an insecure sandbox."
 msgstr ""
-"Զգուշացում է ցուցադրվում, երբ հավելվածներն ունեն տնային կամ համակարգային "
+"Ավելացվել է զգուշացում, երբ հավելվածներն ունեն տնային կամ համակարգային "
 "պանակների, գտնվելու վայրի, կարգավորումների հասանելիություն կամ անապահով "
 "մեկուսացված միջավայր։"
 
@@ -134,25 +134,25 @@ msgstr ""
 
 #: data/appcenter.metainfo.xml.in:245
 msgid "Show a placeholder banner on the home page when loading"
-msgstr "Բեռնման ընթացքում գլխավոր էջում ցուցադրվում է ժամանակավոր բաններ"
+msgstr "Բեռնման ընթացքում գլխավոր էջում ցուցադրվել է ժամանակավոր բաններ"
 
 #: data/appcenter.metainfo.xml.in:246
 msgid "Don't list non-AppCenter apps under a separate header in category views"
 msgstr ""
-"Կատեգորիաների դիտումներում AppCenter-ից դուրս հավելվածներն այլևս չեն "
-"թվարկվում առանձին վերնագրի տակ"
+"Դադարեցվել է AppCenter-ից դուրս հավելվածների թվարկումը առանձին վերնագրի տակ "
+"կատեգորիաների դիտումներում"
 
 #: data/appcenter.metainfo.xml.in:268
 msgid "Offer a Repair option if Flatpak updates fail"
 msgstr ""
-"Flatpak-ի թարմացումների ձախողման դեպքում առաջարկվում է վերանորոգման տարբերակ"
+"Flatpak-ի թարմացումների ձախողման դեպքում առաջարկվել է վերանորոգման տարբերակ"
 
 #: data/appcenter.metainfo.xml.in:269
 msgid ""
 "Show a message in the updates view when up to date, including when updates "
 "were last checked"
 msgstr ""
-"Երբ ամեն ինչ թարմացված է, թարմացումների դիտումում ցուցադրվում է "
+"Երբ ամեն ինչ թարմացված է, թարմացումների դիտումում ցուցադրվել է "
 "հաղորդագրություն, այդ թվում՝ վերջին ստուգման ժամանակը"
 
 #: data/io.elementary.appcenter.desktop.in.in:8
@@ -166,8 +166,10 @@ msgstr "Ստուգել թարմացումները"
 
 #: data/io.elementary.appcenter.policy.in:10
 msgid "Repair software sources"
-msgstr "Վերանորոգել ծրագրաշարի աղբյուրները"
+msgstr "Վերանորոգել ծրագրային ապահովման աղբյուրները"
 
 #: data/io.elementary.appcenter.policy.in:11
 msgid "Authentication is required to repair software sources"
-msgstr "Ծրագրաշարի աղբյուրները վերանորոգելու համար անհրաժեշտ է նույնականացում"
+msgstr ""
+"Ծրագրային ապահովման աղբյուրները վերանորոգելու համար անհրաժեշտ է "
+"նույնականացում"
