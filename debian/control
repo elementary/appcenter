@@ -27,7 +27,7 @@ Homepage: https://github.com/elementary/appcenter
 
 Package: io.elementary.appcenter
 Architecture: any
-Priority: extra
+Priority: optional
 Breaks: appcenter-daemon, appcenter (<< 8.5.0)
 Replaces: appcenter-daemon, appcenter (<< 8.5.0)
 Depends: appstream (>= 0.12),
@@ -40,7 +40,7 @@ Description: Fast application store
 
 Package: io.elementary.appcenter-casper
 Architecture: any
-Priority: extra
+Priority: optional
 Breaks: appcenter-casper (<< 8.5.0)
 Replaces: appcenter-casper (<< 8.5.0)
 Depends: casper, ${misc:Depends}
