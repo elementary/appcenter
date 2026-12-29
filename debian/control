@@ -43,7 +43,7 @@ Architecture: any
 Priority: extra
 Breaks: appcenter-casper (<< 8.5.0)
 Replaces: appcenter-casper (<< 8.5.0)
-Depends: casper
+Depends: casper, ${misc:Depends}
 Description: Disable AppCenter daemon in casper
  Disable AppCenter daemon when running in a live system with casper
 
