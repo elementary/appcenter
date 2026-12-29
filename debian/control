@@ -2,7 +2,7 @@ Source: io.elementary.appcenter
 Section: utils
 Maintainer: elementary Builds Team <builds@elementary.io>
 Build-Depends: appstream (>= 1.0.0),
-               debhelper (>= 10.5.1),
+               debhelper-compat (= 13),
                desktop-file-utils,
                gettext,
                libadwaita-1-dev,
