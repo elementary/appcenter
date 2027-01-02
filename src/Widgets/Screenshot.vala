@@ -14,6 +14,7 @@ public class AppCenter.Screenshot : Granite.Bin {
 
     private static Gee.HashMap<string, Gtk.CssProvider>? providers;
     private Gtk.Picture picture;
+    private string? accent_color;
 
     class construct {
         set_css_name ("screenshot");
@@ -40,18 +41,18 @@ public class AppCenter.Screenshot : Granite.Bin {
         add_css_class (Granite.CssClass.CARD);
 
         bind_property ("caption", label, "label");
+
+        // g_signal_connect_object () doesn't ref us into the process-lifetime Granite.Settings singleton
+        Granite.Settings.get_default ().notify["prefers-color-scheme"].connect (update_accent_color);
     }
 
     public void set_branding (AppCenterCore.Package package) {
-        set_accent_color (package.get_color_primary ());
-
-        Granite.Settings.get_default ().notify["prefers-color-scheme"].connect (() => {
-            set_accent_color (package.get_color_primary ());
-        });
+        accent_color = package.get_color_primary ();
+        update_accent_color ();
     }
 
-    private void set_accent_color (string? color) {
-        if (color == null) {
+    private void update_accent_color () {
+        if (accent_color == null) {
             /* We automatically use the accent color */
             return;
         }
@@ -60,29 +61,29 @@ public class AppCenter.Screenshot : Granite.Bin {
             providers = new Gee.HashMap<string, Gtk.CssProvider> ();
         }
 
-        var color_class = color.replace ("#", "color-");
+        var color_class = accent_color.replace ("#", "color-");
         css_classes = {Granite.CssClass.CARD, color_class};
 
-        if (!providers.has_key (color)) {
+        if (!providers.has_key (accent_color)) {
             var bg_rgba = Gdk.RGBA ();
-            bg_rgba.parse (color);
+            bg_rgba.parse (accent_color);
 
             var text_color = Granite.contrasting_foreground_color (bg_rgba).to_string ();
 
             string style = @"
                 screenshot.$color_class {
-                    background-color: $color;
-                    color: mix($color, $text_color, 0.9);
+                    background-color: $accent_color;
+                    color: mix($accent_color, $text_color, 0.9);
                 }
             ";
 
             var style_provider = new Gtk.CssProvider ();
             style_provider.load_from_string (style);
 
-            providers[color] = style_provider;
+            providers[accent_color] = style_provider;
             Gtk.StyleContext.add_provider_for_display (
                 Gdk.Display.get_default (),
-                providers[color],
+                providers[accent_color],
                 Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION
             );
         }
